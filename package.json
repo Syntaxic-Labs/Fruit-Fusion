@@ -1,0 +1,44 @@
+{
+  "name": "syntaxic-fruit-fusion",
+  "version": "1.0.0",
+  "description": "A high-performance fruit fusion game component built with Matter.js and React",
+  "author": "Syntaxic Labs",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/syntaxic-fruit-fusion.umd.js",
+  "module": "./dist/syntaxic-fruit-fusion.es.js",
+  "exports": {
+    ".": {
+      "import": "./dist/syntaxic-fruit-fusion.es.js",
+      "require": "./dist/syntaxic-fruit-fusion.umd.js"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "matter-js": "^0.20.0"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^9.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.5.0",
+    "vite": "^8.0.9"
+  }
+}
