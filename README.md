@@ -2,6 +2,8 @@
 
 [![Donate](https://img.shields.io/badge/Donate-Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/syntaxic)
 
+![Preview Game](./preview.png)
+
 **Syntaxic Fruit Fusion** is a high-performance physics-based merge game built with React and Matter.js. Inspired by the viral "Suika Game" mechanics, this project features a custom-tuned **Liquid Physics** engine designed to provide ultra-smooth fruit movement, zero-friction interactions, and seamless object stacking.
 
 ## Features
