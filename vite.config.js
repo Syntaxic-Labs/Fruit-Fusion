@@ -5,6 +5,7 @@ import { resolve } from 'path';
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [react()],
+  publicDir: false, // Prevent copying of public assets to dist in library mode
   build: {
     lib: {
       entry: resolve(__dirname, 'src/index.js'),

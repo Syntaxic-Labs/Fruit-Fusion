@@ -1,6 +1,6 @@
 {
   "name": "syntaxic-fruit-fusion",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A high-performance fruit fusion game component built with Matter.js and React",
   "author": "Syntaxic Labs",
   "license": "MIT",
@@ -15,7 +15,8 @@
     "./style.css": "./dist/style.css"
   },
   "files": [
-    "dist"
+    "dist",
+    "preview.png"
   ],
   "scripts": {
     "dev": "vite",
